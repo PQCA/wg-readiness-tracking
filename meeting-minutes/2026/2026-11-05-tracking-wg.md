@@ -5,7 +5,7 @@ grand_parent: Meeting Minutes
 ---
 
 # Post-Quantum Cryptography Alliance - Readiness Tracking Working Group Meeting 05 November, 2026
-[**View Recording**](pending)
+[**View Recording**](https://zoom.us/rec/share/gqjD6e4mK0MH1FtXyfrzUDNxHHHv-Ryb7M6cvlwembDGFb38tQPVHIXEF9GllYLr.cpXAgO5veDtChh6C)
 *Recordings are also available on your [Open Profile](https://openprofile.dev/my-meetings) page under Past Meetings*  
 [**Join the meeting**](https://zoom-lfx.platform.linuxfoundation.org/meeting/92180236021?password%3Db0389cf7-46b4-4b12-8960-743736597cff&sa=D&source=calendar&ust=1779060340269221&usg=AOvVaw0xXXgXsS7I24ZkWvbZYInS)  
 [**PQCA Meeting Calendar**](https://pqca.org/calendar/)  
@@ -96,4 +96,4 @@ Updegrove LLP, which provides legal counsel to the Linux Foundation.
 
 ---
 
-**Adjourned:**  09:?? am PT.
+**Adjourned:**  09:18 am PT.
