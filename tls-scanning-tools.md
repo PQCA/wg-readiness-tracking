@@ -30,3 +30,4 @@ Status: 🟢 Supported / 🟡 Partial / 🔴 Not Supported
 * Please give the first version that tests the listed groups, and link the release notes, changelog, pull request or source code that shows it.
 * Group names follow the IANA TLS Supported Groups registry.
 * This page covers whether a tool can test a server's support for ML-KEM groups. What a particular client negotiates with that server, and post-quantum certificates, are out of scope.
+* A server that rejects an ML-KEM group and a handshake that fails or times out are different results. Where known, please say in the notes whether the tool reports timeouts and connection errors separately from a rejected group, so that an error is not read as "not supported".
