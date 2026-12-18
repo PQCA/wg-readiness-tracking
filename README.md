@@ -20,12 +20,14 @@ asymmetric cryptography.
 * [Web Browsers](web-browsers.md) - Tracking PQC support in major web browsers
 * [TPMs](tpm.md) - Trusted Platform Modules
 * [Industrial OT and CPS](industrial-ot-cps.md) - Tracking PQC readiness for industrial operational technology and cyber-physical systems
+* [TLS Scanning Tools](tls-scanning-tools.md) - Tracking ML-KEM key exchange detection in TLS scanning tools
 
 ## Other Data Sources
 
 ### Trackers
 
 * [Cloudflare PQC Tracker](https://developers.cloudflare.com/ssl/post-quantum-cryptography/pqc-support/)
+* [opencbom](https://opencbom.com) - Open registry of CycloneDX CBOMs for open-source packages on npm, PyPI, Maven, Go, crates.io and NuGet, scanned from source, with scanner version, scan date and source hash recorded for each release
 * [PKI Consortium Tracker](https://pkic.org/wg/pqc/pqccm/) - Outdated, but potentially useful
 * [PQCToday Tracker](https://www.pqctoday.com/migrate?tab=vendorrisk)
 * [Smallstep tpm-cbom](https://smallstep.github.io/tpm-cbom/#/) - TPM census with per-model cryptographic details (algorithms, firmware update signing, certifications) published as CycloneDX CBOMs, with source citations for each value
