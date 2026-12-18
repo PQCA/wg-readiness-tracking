@@ -27,6 +27,7 @@ asymmetric cryptography.
 
 * [Cloudflare PQC Tracker](https://developers.cloudflare.com/ssl/post-quantum-cryptography/pqc-support/)
 * [Does It Quantum](https://doesitquantum.com/) - Sourced readiness catalog for software and services, with separate key exchange and signature assessments and version and configuration details.
+* [opencbom](https://opencbom.com) - Open registry of CycloneDX CBOMs for open-source packages on npm, PyPI, Maven, Go, crates.io and NuGet, scanned from source, with scanner version, scan date and source hash recorded for each release
 * [PKI Consortium Tracker](https://pkic.org/wg/pqc/pqccm/) - Outdated, but potentially useful
 * [PQCToday Tracker](https://www.pqctoday.com/migrate?tab=vendorrisk)
 * [Smallstep tpm-cbom](https://smallstep.github.io/tpm-cbom/#/) - TPM census with per-model cryptographic details (algorithms, firmware update signing, certifications) published as CycloneDX CBOMs, with source citations for each value
