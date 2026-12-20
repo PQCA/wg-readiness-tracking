@@ -30,6 +30,7 @@ asymmetric cryptography.
 * [opencbom](https://opencbom.com) - Open registry of CycloneDX CBOMs for open-source packages on npm, PyPI, Maven, Go, crates.io and NuGet, scanned from source, with scanner version, scan date and source hash recorded for each release
 * [PKI Consortium Tracker](https://pkic.org/wg/pqc/pqccm/) - Outdated, but potentially useful
 * [PQCToday Tracker](https://www.pqctoday.com/migrate?tab=vendorrisk)
+* [ShorList](https://github.com/shorlist/shorlist) - Open, versioned catalogue of the forms in which cryptography appears in source code and configuration, each row with a primary source and decoys, with a generator that scores crypto-inventory and CBOM scanners against it; per-scanner results are published in the repository
 * [Smallstep tpm-cbom](https://smallstep.github.io/tpm-cbom/#/) - TPM census with per-model cryptographic details (algorithms, firmware update signing, certifications) published as CycloneDX CBOMs, with source citations for each value
  
 ### Vendor PQC Sites
