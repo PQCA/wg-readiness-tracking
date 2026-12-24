@@ -30,7 +30,7 @@ asymmetric cryptography.
 * [opencbom](https://opencbom.com) - Open registry of CycloneDX CBOMs for open-source packages on npm, PyPI, Maven, Go, crates.io and NuGet, scanned from source, with scanner version, scan date and source hash recorded for each release
 * [PKI Consortium Tracker](https://pkic.org/wg/pqc/pqccm/) - Outdated, but potentially useful
 * [PQCToday Tracker](https://www.pqctoday.com/migrate?tab=vendorrisk)
-* [QuantumCrypto.dev](https://www.quantumcrypto.dev/web-tls/) - Open CC BY 4.0 tracker auditing live mainnet post-quantum signatures across 85 blockchains and 44 wallets plus reproducible OpenSSL 3.5.5 TLS/P-256 CA scans of 100 crypto web domains and 30 Exchange API / Blockchain RPC endpoints ([data & schemas](https://www.quantumcrypto.dev/data/))
+* [QuantumCrypto.dev](https://www.quantumcrypto.dev/web-tls/) - Open CC BY 4.0 tracker auditing live mainnet post-quantum signatures across 128 blockchains and 70 wallets, reproducible mainnet PQ cryptographic proofs across 26 chains ([/proofs/](https://www.quantumcrypto.dev/proofs/)), and daily OpenSSL 3.5.5 TLS/P-256 CA scans across 100 crypto web domains and 50 Exchange API / Blockchain RPC endpoints ([data & schemas](https://www.quantumcrypto.dev/data/))
 * [Smallstep tpm-cbom](https://smallstep.github.io/tpm-cbom/#/) - TPM census with per-model cryptographic details (algorithms, firmware update signing, certifications) published as CycloneDX CBOMs, with source citations for each value
  
 ### Vendor PQC Sites
